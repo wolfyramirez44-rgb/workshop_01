@@ -7,6 +7,8 @@
 
 ## 📋 Workshop 1 Deliverables
 
+**FILE** `Workshop1.pdf`
+
 ### 1. System Requirements
 
 **Functional Requirements:**
